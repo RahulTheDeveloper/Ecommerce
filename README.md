@@ -33,5 +33,5 @@ This project is a fully functional e-commerce website that includes features suc
 
 1. Clone the repository:
    ```sh
-   git clone https://github.com/PrabhatTheCoder/Ecommerce.git
+   git clone https://github.com/RahulTheDeveloper/Ecommerce.git
    
